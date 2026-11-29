@@ -1,0 +1,12 @@
+body {
+    background-color: rgb(231, 179, 179);
+}
+
+.card img {
+    height: 250px;
+    object-fit: cover;
+}
+
+footer {
+    font-weight: bold;
+}

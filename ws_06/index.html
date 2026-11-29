@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muskan Bootstrap Website</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="#">Muskan</a>
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#about">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#courses">Courses</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <div class="container mt-4">
+
+        <h1 class="text-center text-primary">
+            Welcome to Muskan's Page
+        </h1>
+
+        <!-- Alert -->
+
+        <div class="alert alert-success" role="alert">
+            Welcome to my Bootstrap website!
+        </div>
+
+        <!-- Card -->
+
+        <div class="card mx-auto" style="width: 18rem;">
+
+            <img src="a6fc849f19.jpeg.jpg"
+                 class="card-img-top"
+                 alt="My Photo">
+
+            <div class="card-body">
+
+                <h5 class="card-title">
+                    Muskan Mayar
+                </h5>
+
+                <p class="card-text">
+                    ICT Student at Laurea University.
+                </p>
+
+                <a href="https://poki.com"
+                   class="btn btn-primary"
+                   target="_blank">
+
+                    Visit Poki
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <br>
+
+        <!-- Grid Layout -->
+
+        <div class="container">
+
+            <div class="row text-center">
+
+                <div class="col-md-4 col-12 p-3 bg-light border">
+                    HTML
+                </div>
+
+                <div class="col-md-4 col-12 p-3 bg-light border">
+                    CSS
+                </div>
+
+                <div class="col-md-4 col-12 p-3 bg-light border">
+                    JavaScript
+                </div>
+
+            </div>
+
+        </div>
+
+        <br>
+
+        <!-- Buttons -->
+
+        <div class="text-center">
+
+            <button class="btn btn-primary">
+                Primary
+            </button>
+
+            <button class="btn btn-secondary">
+                Secondary
+            </button>
+
+            <button class="btn btn-success">
+                Success
+            </button>
+
+        </div>
+
+        <br>
+
+        <!-- About Section -->
+
+        <section id="about">
+
+            <h2>About Me</h2>
+
+            <p>
+                Hello! My name is Muskan. I am an ICT student at Laurea University.
+                I enjoy watching movies, traveling, and learning web development.
+            </p>
+
+        </section>
+
+        <hr>
+
+        <!-- Courses -->
+
+        <section id="courses">
+
+            <h2>My Courses</h2>
+
+            <table class="table table-bordered">
+
+                <tr>
+                    <th>Course</th>
+                    <th>Status</th>
+                </tr>
+
+                <tr>
+                    <td>Web Development</td>
+                    <td>Ongoing</td>
+                </tr>
+
+                <tr>
+                    <td>Programming Basics</td>
+                    <td>Ongoing</td>
+                </tr>
+
+                <tr>
+                    <td>Database Design</td>
+                    <td>Ongoing</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+        <hr>
+
+        <!-- Contact -->
+
+        <section id="contact">
+
+            <h2>Contact Me</h2>
+
+            <form>
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Name
+                    </label>
+
+                    <input type="text"
+                           class="form-control">
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Email
+                    </label>
+
+                    <input type="email"
+                           class="form-control">
+
+                </div>
+
+                <button type="submit"
+                        class="btn btn-primary">
+
+                    Submit
+
+                </button>
+
+            </form>
+
+        </section>
+
+    </div>
+
+    <footer class="text-center mt-4 p-3 bg-light">
+
+        Copyright 2026 Muskan Mayar
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
