@@ -59,9 +59,11 @@ h3 {
 /* Image */
 
 .filter-image {
-    width: 300px;
+    width: 400px;
+    height: 250px;
     max-width: 100%;
-    height: auto;
+    object-fit: cover;
+
     border-radius: 15px;
     display: block;
     margin: 20px auto;
@@ -119,4 +121,259 @@ footer {
     text-align: center;
     padding: 20px;
     margin-top: 40px;
+}
+
+
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input,
+textarea {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background-color: rgb(218, 49, 154);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(175, 30, 120);
+}
+
+
+.hero {
+    text-align: center;
+    padding: 40px;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    color: rgb(218, 49, 154);
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: auto;
+}
+
+.info-card {
+    background-color: rgba(255, 255, 255, 0.4);
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+}
+
+.quote-box {
+    text-align: center;
+    margin-top: 30px;
+    font-style: italic;
+    font-size: 1.2rem;
+    color: rgb(218, 49, 154);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: rgb(231, 179, 179);
+    margin: 0;
+}
+
+/* Header */
+
+header {
+    background-color: pink;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    color: rgb(218, 49, 154);
+}
+
+/* Navigation */
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    display: inline-block;
+    background-color: white;
+    color: rgb(218, 49, 154);
+    text-decoration: none;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    background-color: rgb(218, 49, 154);
+    color: white;
+    transform: scale(1.05);
+}
+
+/* Main Section */
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px;
+}
+
+h2,
+h3 {
+    color: rgb(218, 49, 154);
+}
+
+/* Hero */
+
+.hero {
+    text-align: center;
+}
+
+.hero h2 {
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Image */
+
+.filter-image {
+    width: 350px;
+    height: 250px;
+    max-width: 100%;
+    object-fit: cover;
+
+    border-radius: 15px;
+    display: block;
+    margin: 20px auto;
+
+    filter: grayscale(100%);
+    transition: all 0.5s ease;
+}
+
+.filter-image:hover {
+    filter: grayscale(0%);
+    transform: scale(1.05);
+}
+
+/* Cards */
+
+.info-card {
+    background-color: rgba(255, 255, 255, 0.4);
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Form */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input,
+textarea {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background-color: rgb(218, 49, 154);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgb(180, 40, 120);
+}
+
+/* Quote */
+
+.quote-box {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 1.2rem;
+    font-style: italic;
+    color: rgb(218, 49, 154);
+}
+
+/* Animation */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Footer */
+
+footer {
+    background-color: pink;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    .filter-image {
+        width: 250px;
+        height: 180px;
+    }
+
 }
